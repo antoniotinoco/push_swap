@@ -1,10 +1,12 @@
-*This project has been created as part of the 42 curriculum by atinoco-.*
+_This project has been created as part of the 42 curriculum by atinoco-._
+
+# Push_swap
 
 ## Description
 
 **push_swap** is an algorithmic sorting challenge that requires sorting a stack of integers using a limited set of operations, with the goal of minimizing the total number of moves. The project explores fundamental concepts in algorithm optimization, data structures (doubly linked lists), and computational complexity.
 
-The core challenge is straightforward: given a random set of integers in stack `a` and an empty stack `b`, sort stack `a` in ascending order using only 11 specific stack operations. However, achieving this with the fewest possible operations—particularly for large datasets—requires careful algorithm selection and implementation.
+The core challenge is straightforward: given a random set of integers in stack `a` and an empty stack `b`, sort stack `a` in ascending order using only 11 specific stack operations. However, achieving this with the fewest possible operations, particularly for large datasets, requires careful algorithm selection and implementation.
 
 ## How It Works
 
@@ -26,14 +28,14 @@ To pass the project, your algorithm must sort:
 - **100 random numbers** in fewer than **700 operations**
 - **500 random numbers** in fewer than **5,500 operations**
 
-These benchmarks require an efficient algorithm—simple approaches like bubble sort won't cut it.
+These benchmarks require an efficient algorithm. Simple approaches like bubble sort won't cut it.
 
 ### The Solution: Turk Algorithm
 
 This implementation uses the **Turk Algorithm** (also known as the "cost-based" or "cheapest move" algorithm), which works in four main phases:
 
 #### Phase 1: Push to B (except 3)
-Push all elements from A to B, leaving only 3 in A. The order doesn't matter yet—we're just moving data.
+Push all elements from A to B, leaving only 3 in A. The order doesn't matter yet, we're just moving data.
 
 #### Phase 2: Sort the 3
 Sort the remaining 3 elements in A using hardcoded logic (maximum 2 operations needed).
@@ -92,7 +94,7 @@ The project uses **doubly linked lists** to represent stacks. Here's why:
 **Why linked lists?**
 - Push/pop operations are O(1) (just change pointers)
 - Rotate operations are O(1) (move head/tail pointers)
-- Dynamic memory—grows/shrinks as needed
+- Dynamic memory: grows/shrinks as needed
 - Perfect for stack operations where you only access the top
 
 **Node structure:**
